@@ -43,7 +43,7 @@ Keep your own best-performing post of each shape listed in the site profile as t
 ## Headlines
 
 - Target 40-49 characters. Forms that work: number-led, "How to…", "Why you should…", question + "can" ("How Can <audience> Gain <outcome>?"). High-share words when honest: mistakes, habits, successful, and whatever your field's word for "practitioner" is.
-- Numbers create intrigue; big specific numbers more so ("a 300k rollercoaster", "8 to 80 teams"). Use your own reporting currency and write the symbol out consistently across the post.
+- Numbers create intrigue; big specific numbers more so ("a 300k rollercoaster", "25 to 110+ people"). Use your own reporting currency and write the symbol out consistently across the post.
 - Title + subtitle in title case; subtitle doubles as the meta-description seed.
 - The clickbait test from `/founder-pipeline:brand-voice` applies: if it could headline a content-mill listicle, rewrite.
 
